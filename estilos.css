@@ -1,0 +1,35 @@
+body{
+    font-family: "franklin gothic medium", "arial narrow", Arial, sans-serif;
+    margin: 0;
+}
+section {
+    position: sticky   ;
+    top: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 20px;
+}
+section img {
+    max-width: 40%;
+    border-radius: 15%;
+    box-shadow: 0 4px 12px rgba(0, 0, 0,1);
+}
+section:nth-child(1) {
+    background-image:url("Imageneslab16/Foto1.jfif");
+    color: rgb(226, 6, 6);
+}
+section:nth-child(2) {
+    background-image:url("Imageneslab16/foto2.jfif");
+    color: #af2475;
+}
+
+section:nth-child(3) {
+    background-image:url("Imageneslab16/foto3.jfif");
+    color: rgb(61, 40, 40);
+}
+section:nth-child(4) {
+    background-image:url("Imageneslab16/foto4.jfif");
+    color: white;
+}
